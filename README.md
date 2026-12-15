@@ -1,6 +1,6 @@
 # Athrun — Jasa Custom ROM Android & Bypass iPhone
 
-Prototype website jasa custom ROM device Android dan bypass iPhone khusus iPhone 11 Pro Max ke bawah.
+Website jasa custom ROM device Android dan bypass iPhone khusus iPhone 11 Pro Max ke bawah.
 
 ## Paket Android
 
